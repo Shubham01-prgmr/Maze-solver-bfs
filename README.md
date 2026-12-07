@@ -1,2 +1,2 @@
 # Maze-solver-bfs
-Maze Solver using BFS (Python Tkinter)
+Maze Solver using BFS (Python)
